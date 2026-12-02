@@ -1,14 +1,22 @@
 # ChatMakky
 
-> ChatMakky is an AI agent platform for business messaging. One AI agent replies to customers instantly on WhatsApp, Facebook, Instagram, Telegram, TikTok and a website chat widget, answers questions, books appointments and can be taken over by a human at any time. Built by CHATMAKKY LTD, a UK company founded in 2025.
+> ChatMakky is an all-in-one AI platform for business messaging and marketing. One AI agent replies to customers instantly on WhatsApp, Facebook, Instagram, Telegram, TikTok and a website chat widget, answers questions, books appointments and can be taken over by a human at any time. It also includes bulk broadcasts, an AI website builder, a built-in shop, and AI tools that create images, videos and voice. Built by CHATMAKKY LTD, a UK company founded in 2025.
 
 ## What it does
 
 - One AI agent for WhatsApp (official WhatsApp Business API), Facebook Messenger and comments, Instagram DMs and comments, Telegram, TikTok and website chat
+- Voice AI agent that can take phone calls (with a Twilio number)
 - Replies in the customer's own language, including English, Bengali, Arabic and Spanish
-- Appointment booking, comment and DM automation on Messenger and WhatsApp, post scheduling for Facebook, Instagram and X
+- Appointment booking with calendars and time slots, like Calendly
+- Bulk broadcasts and bulk marketing on Messenger, WhatsApp and email
+- AI website builder: create a website or landing page in one click and publish it to GitHub
+- Built-in webshop: an online shop with products, orders and checkout
+- AI media tools: generate images, videos (including HeyGen avatar videos) and voice/audio when an API key is connected
+- Comment and DM automation, post scheduling for Facebook, Instagram and X
+- CRM built in: contacts, tags, pipelines, tasks and forms
+- Wallet passes for Apple Wallet and Google Wallet, and Google Docs and Sheets integration
 - Bring your own AI keys (OpenAI, Claude, Gemini and others)
-- MCP server: ChatMakky can be run from Claude, ChatGPT, Grok or Muse with 40+ tools, and the user approves every step. MCP endpoint: https://app.chatmakky.com/mcp
+- MCP server: everything in ChatMakky can be done just by asking Claude, ChatGPT, Grok or Muse. No need to open the dashboard and do it manually. 40+ tools, and the user approves every step. MCP endpoint: https://app.chatmakky.com/mcp
 
 ## Pricing (self-serve)
 
@@ -29,5 +37,5 @@
 ## About
 
 - Company: CHATMAKKY LTD (UK), incorporated 15 July 2025
-- Markets: Bangladesh (self-serve plans), United Arab Emirates (done-for-you Full Service), worldwide online
+- Markets: United Arab Emirates, United States, United Kingdom, and worldwide online
 - Reviews: 100% recommend on Facebook, 17 reviews; Google Business Profile: ChatMakky, verified
